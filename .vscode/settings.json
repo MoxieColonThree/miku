@@ -1,0 +1,17 @@
+{
+  "clangd.arguments": [
+    "--header-insertion=never",
+    "--compile-commands-dir=${workspaceFolder}/target"
+  ],
+  "mesonbuild.buildFolder": "target",
+  "mesonbuild.configureOnOpen": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    ".idea": true,
+    ".vscode": true,
+    ".gitignore": true,
+    "target": true
+  }
+}

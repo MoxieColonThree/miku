@@ -1,0 +1,12 @@
+[Desktop Entry]
+Comment=She's hiding in your kernel!
+Exec=/usr/local/bin/miku
+GenericName=Miku
+Name=Miku
+NoDisplay=false
+Path=/usr/local/bin
+PrefersNonDefaultGPU=false
+StartupNotify=false
+Terminal=false
+TerminalOptions=
+Type=Application
