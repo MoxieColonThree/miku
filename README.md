@@ -1,6 +1,5 @@
 # Miku
 ## She's hiding in your kernel!
----
 note: i didn't make this. yea. but i was told to publish it on my github soooo here u go have funnn
 
 small linux program that gives you a randomized miku jumpscare!!! she pops up on your screen every now and then
