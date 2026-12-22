@@ -6,7 +6,7 @@ small linux program that gives you a randomized miku jumpscare!!! she pops up on
 what purpose does this have? i dunno its funny lmfao
 
 uses sdl3 and a custom wayland layer-shell implementation.
----
+
 ### WHY IS THERE CODE??? MAKE A FUCKING .EXE FILE AND GIVE IT TO ME.
 uhhhhh nope youll need to compile yourself
 
