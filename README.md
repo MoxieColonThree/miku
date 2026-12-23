@@ -1,12 +1,17 @@
 # Miku
 ## She's hiding in your kernel!
-note: i didn't make this. yea. but i was told to publish it on my github soooo here u go have funnn
+note: i didn't make the original version of this. yea. but i was told to publish it on my github soooo here u go have funnn
 
 small linux program that gives you a randomized miku jumpscare!!! she pops up on your screen every now and then
 
 what purpose does this have? i dunno its funny lmfao
 
 uses sdl3 and a custom wayland layer-shell implementation.
+
+## run instructions
+running miku in a terminal with no arguments will give you a prompt asking you how many mikus you want to run.
+by specifying a number, eg. `./miku 3`, the prompt will be bypassed and miku will launch as many instances as defined by the launch argument.
+this can also be used to run miku without a terminal, for example with a desktop entry.
 
 ## WHY IS THERE CODE??? MAKE A FUCKING .EXE FILE AND GIVE IT TO ME.
 uhhhhh nope youll need to compile yourself

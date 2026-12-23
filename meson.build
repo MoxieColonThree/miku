@@ -1,6 +1,6 @@
 project(
   'miku', 'cpp',
-  version: '0.0.1',
+  version: '1.0.1',
   meson_version: '>=1.8.0',
 )
 subdir('source')

@@ -1,6 +1,6 @@
 [Desktop Entry]
 Comment=She's hiding in your kernel!
-Exec=/usr/local/bin/miku
+Exec=/usr/local/bin/miku 1
 GenericName=Miku
 Name=Miku
 NoDisplay=false
