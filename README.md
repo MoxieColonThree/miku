@@ -16,7 +16,7 @@ this can also be used to run miku without a terminal, for example with a desktop
 ## WHY IS THERE CODE??? MAKE A FUCKING .EXE FILE AND GIVE IT TO ME.
 uhhhhh nope youll need to compile yourself
 
-or if you're on arch you can use the [pkgbuild](https://github.com/MoxieColonThree/miku/raw/refs/heads/main/PKGBUILD) or install the package from the [newest releases](https://github.com/MoxieColonThree/miku/releases) but you'll still need to install the [sdl-layer pkgbuild](https://github.com/spj02/SDL_layer_pkg) beforehand
+or if you're on arch you can use the [pkgbuild](https://github.com/MoxieColonThree/miku/raw/refs/heads/main/PKGBUILD) but you'll still need to install the [sdl-layer pkgbuild](https://github.com/spj02/SDL_layer_pkg) beforehand
 
 make sure you have the meson build system and cmake installed.
 
