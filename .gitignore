@@ -12,3 +12,8 @@ Thumbs.db
 # Build artifacts.
 /build
 /target
+
+/pkg
+/src
+*.zip
+*.pkg.tar.zst
